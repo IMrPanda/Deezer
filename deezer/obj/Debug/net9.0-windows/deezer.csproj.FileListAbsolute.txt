@@ -1,0 +1,16 @@
+C:\Users\ulusi\Desktop\ndp\deezer\bin\Debug\net9.0-windows\deezer.exe
+C:\Users\ulusi\Desktop\ndp\deezer\bin\Debug\net9.0-windows\deezer.deps.json
+C:\Users\ulusi\Desktop\ndp\deezer\bin\Debug\net9.0-windows\deezer.runtimeconfig.json
+C:\Users\ulusi\Desktop\ndp\deezer\bin\Debug\net9.0-windows\deezer.dll
+C:\Users\ulusi\Desktop\ndp\deezer\bin\Debug\net9.0-windows\deezer.pdb
+C:\Users\ulusi\Desktop\ndp\deezer\obj\Debug\net9.0-windows\deezer.csproj.GenerateResource.cache
+C:\Users\ulusi\Desktop\ndp\deezer\obj\Debug\net9.0-windows\deezer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ulusi\Desktop\ndp\deezer\obj\Debug\net9.0-windows\deezer.AssemblyInfoInputs.cache
+C:\Users\ulusi\Desktop\ndp\deezer\obj\Debug\net9.0-windows\deezer.AssemblyInfo.cs
+C:\Users\ulusi\Desktop\ndp\deezer\obj\Debug\net9.0-windows\deezer.csproj.CoreCompileInputs.cache
+C:\Users\ulusi\Desktop\ndp\deezer\obj\Debug\net9.0-windows\deezer.dll
+C:\Users\ulusi\Desktop\ndp\deezer\obj\Debug\net9.0-windows\refint\deezer.dll
+C:\Users\ulusi\Desktop\ndp\deezer\obj\Debug\net9.0-windows\deezer.pdb
+C:\Users\ulusi\Desktop\ndp\deezer\obj\Debug\net9.0-windows\deezer.genruntimeconfig.cache
+C:\Users\ulusi\Desktop\ndp\deezer\obj\Debug\net9.0-windows\ref\deezer.dll
+C:\Users\ulusi\Desktop\ndp\deezer\obj\Debug\net9.0-windows\deezer.DEEZER.resources
